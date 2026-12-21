@@ -104,4 +104,5 @@ COPY wait-for-psql.py /usr/local/bin/wait-for-psql.py
 USER odoo
 
 ENTRYPOINT ["/entrypoint.sh"]
+# If entrypoint gives you problems, then instead of the entrypoint, wait for the db to finish and then restart the odoo container
 CMD ["odoo"]

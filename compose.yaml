@@ -1,7 +1,7 @@
 services:
   odoo_custom_by_odaher:
     build:
-      context: ./18.0
+      context: ./18
       dockerfile: Dockerfile
     depends_on:
       - db
@@ -9,8 +9,8 @@ services:
       - "8999:8069"
     volumes:
       - dev_pandas_odoo_data:/var/lib/odoo
-      - ./18.0/config:/etc/odoo
-      - ./18.0/addons:/mnt/extra-addons
+      - ./18/config:/etc/odoo
+      - ./18/addons:/mnt/extra-addons
 
     container_name: dev_pandas_odoo
 

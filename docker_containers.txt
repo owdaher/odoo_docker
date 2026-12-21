@@ -1,0 +1,20 @@
+CONTAINER ID   IMAGE                                                                          COMMAND                  CREATED         STATUS                       PORTS                 NAMES
+5db11af5f1f4   odoo:18.0                                                                      "/entrypoint.sh odoo"    13 days ago     Exited (0) 7 days ago                              sme_sim_odoo
+495374b8b5a8   dpage/pgadmin4:latest                                                          "/entrypoint.sh"         13 days ago     Exited (0) 7 days ago                              sme_sim_pgadmin
+94a323fbfa05   postgres:17                                                                    "docker-entrypoint.s…"   13 days ago     Exited (0) 7 days ago                              sme_sim_odoo_db
+07e23dfbd9f8   dpage/pgadmin4:latest                                                          "/entrypoint.sh"         2 weeks ago     Exited (0) 13 hours ago                            pcc_cmis_pgadmin
+f7938d47620b   odoo:18.0                                                                      "/entrypoint.sh odoo"    2 weeks ago     Exited (0) 12 hours ago                            pcc_cmis_odoo
+2a59cb32ee8c   postgres:17                                                                    "docker-entrypoint.s…"   2 weeks ago     Exited (0) 12 hours ago                            pcc_cmis_db
+fff37bacd0e5   1abef02c36e0                                                                   "/entrypoint.sh odoo"    2 months ago    Exited (0) 2 months ago                            erm_odoo
+6fae84ccd4bc   dpage/pgadmin4:latest                                                          "/entrypoint.sh"         2 months ago    Exited (0) 2 months ago                            erm_pgadmin
+c80cbbb47cf5   postgres:15                                                                    "docker-entrypoint.s…"   2 months ago    Exited (0) 2 months ago                            erm_odoo_db
+df877c17ec3a   ddev/ddev-ssh-agent:v1.24.6-built                                              "/entry.sh ssh-agent"    3 months ago    Exited (2) 3 months ago                            ddev-ssh-agent
+98169ca9d8af   vsc-0.456.0-98595e374f8c0a295d47c8c2d6ae7a9eb2eaedb281bfd63492481b14f1c756ff   "/bin/sh -c 'echo Co…"   8 months ago    Exited (0) 8 months ago                            nostalgic_perlman
+e73a650e16e0   odaher-django-web                                                              "python manage.py ru…"   11 months ago   Exited (0) 11 months ago                           django-odaher
+9923ae5dd91f   postgres:17                                                                    "docker-entrypoint.s…"   11 months ago   Exited (0) 11 months ago                           django-odaher-db
+72dcc0e778ec   docker-udata-udata                                                             "/udata/entrypoint.s…"   17 months ago   Exited (255) 17 months ago                         docker-udata-udata-1
+5dd43a075f79   mongo:6.0.4                                                                    "docker-entrypoint.s…"   18 months ago   Exited (0) 17 months ago                           docker-udata-mongodb-1
+219525cc0b1b   vsc-0.413.0-a80d1f3f4e34983dd4a6427fb318247eecf737e38e189541d1886c4f6826981c   "/bin/sh -c 'echo Co…"   19 months ago   Exited (255) 18 months ago                         vigilant_jemison
+6649e5ec71a5   vsc-0.413.0-a80d1f3f4e34983dd4a6427fb318247eecf737e38e189541d1886c4f6826981c   "/bin/sh -c 'echo Co…"   19 months ago   Exited (0) 19 months ago                           unruffled_neumann
+cf866a766a51   synesthesiam/opentts:all                                                       ".venv/bin/python3 a…"   20 months ago   Exited (0) 8 months ago                            od_tts
+bb256652f420   mysql:8                                                                        "docker-entrypoint.s…"   2 years ago     Exited (255) 2 years ago     3306/tcp, 33060/tcp   mysql
